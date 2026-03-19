@@ -1,0 +1,937 @@
+[{
+  "_id": "TASK-001-a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "taskName": "Create Homepage Wireframe",
+  "description": "Design initial wireframe for homepage layout",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-01-17T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1734579200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T13:58:43.699Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T13:58:43.701Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-002-b2c3d4e5-f6g7-8901-bcde-fg2345678901",
+  "taskName": "Design UI Components",
+  "description": "Create reusable UI component library",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-01-20T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1734579200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:00:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-003-c3d4e5f6-g7h8-9012-cdef-gh3456789012",
+  "taskName": "Implement User Authentication",
+  "description": "Set up JWT-based authentication system",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-01-25T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1737411200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:02:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:55:11.887Z"
+  },
+  "paymentStatus": "PAID",
+  "paymentAmount": 15000,
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-004-d4e5f6g7-h8i9-0123-defg-hi4567890123",
+  "taskName": "Create Database Schema",
+  "description": "Design MongoDB database structure",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-01-22T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1737411200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:03:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:03:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-005-e5f6g7h8-i9j0-1234-efgh-ij5678901234",
+  "taskName": "Write API Documentation",
+  "description": "Create comprehensive API documentation",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-02-01T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1739923200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:04:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:04:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-006-f6g7h8i9-j0k1-2345-fghi-jk6789012345",
+  "taskName": "Implement Payment Gateway",
+  "description": "Integrate Stripe payment processing",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-02-05T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1742515200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:05:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:05:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-007-g7h8i9j0-k1l2-3456-ghij-kl7890123456",
+  "taskName": "Create Data Visualizations",
+  "description": "Design charts and graphs for analytics",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-03-15T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1745193600000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:06:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:06:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-008-h8i9j0k1-l2m3-4567-hijk-lm8901234567",
+  "taskName": "Set Up Employee Database",
+  "description": "Create database for employee records",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-04-10T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1747872000000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:07:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:54:46.580Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-009-i9j0k1l2-m3n4-5678-ijkl-mn9012345678",
+  "taskName": "Configure AWS Services",
+  "description": "Set up EC2, S3, and RDS on AWS",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-05-20T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1750464000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:08:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:08:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-010-j0k1l2m3-n4o5-6789-jklm-no0123456789",
+  "taskName": "Implement Rate Limiting",
+  "description": "Add rate limiting to API endpoints",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-06-25T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1753142400000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:09:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:09:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-011-k1l2m3n4-o5p6-7890-klmn-op1234567890",
+  "taskName": "Create Email Templates",
+  "description": "Design marketing email templates",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-07-30T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1755734400000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:10:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T06:01:45.224Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-012-l2m3n4o5-p6q7-8901-lmno-pq2345678901",
+  "taskName": "Inventory Tracking Module",
+  "description": "Build module for real-time inventory tracking",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-08-05T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1758412800000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:11:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:11:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-013-m3n4o5p6-q7r8-9012-mnop-qr3456789012",
+  "taskName": "Performance Testing",
+  "description": "Conduct load and performance testing",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-01-30T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1734579200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:12:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:55:16.038Z"
+  },
+  "paymentStatus": "PAID",
+  "paymentAmount": 10000,
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-014-n4o5p6q7-r8s9-0123-nopq-rs4567890123",
+  "taskName": "Mobile App UI Design",
+  "description": "Design mobile app user interface",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-02-10T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1737411200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:13:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:13:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-015-o5p6q7r8-s9t0-1234-opqr-st5678901234",
+  "taskName": "CRM Data Migration",
+  "description": "Migrate data from old CRM to new system",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-02-28T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1739923200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:14:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:14:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-016-p6q7r8s9-t0u1-2345-pqrs-tu6789012345",
+  "taskName": "Shopping Cart Implementation",
+  "description": "Develop shopping cart functionality",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-03-05T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1742515200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:15:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-017-q7r8s9t0-u1v2-3456-qrst-uv7890123456",
+  "taskName": "Data Pipeline Setup",
+  "description": "Create ETL pipeline for data processing",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-04-15T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1745193600000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:16:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:16:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-018-r8s9t0u1-v2w3-4567-rstu-vw8901234567",
+  "taskName": "Attendance Module",
+  "description": "Develop employee attendance tracking",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-05-10T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1747872000000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:17:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:54:47.978Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-019-s9t0u1v2-w3x4-5678-stuv-wx9012345678",
+  "taskName": "Server Monitoring Setup",
+  "description": "Configure monitoring for cloud servers",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-06-20T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1750464000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:18:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:18:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-020-t0u1v2w3-x4y5-6789-tuvw-xy0123456789",
+  "taskName": "API Security Implementation",
+  "description": "Add OAuth2 and API key security",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-07-25T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1753142400000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:19:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:19:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-021-u1v2w3x4-y5z6-7890-uvwx-yz1234567890",
+  "taskName": "Campaign Analytics",
+  "description": "Build analytics for marketing campaigns",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-08-30T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1755734400000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T06:02:00.340Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-022-v2w3x4y5-z6a7-8901-vwxy-za2345678901",
+  "taskName": "Barcode Scanner Integration",
+  "description": "Integrate barcode scanner for inventory",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-09-05T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1758412800000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:21:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:21:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-023-w3x4y5z6-a7b8-9012-wxyz-ab3456789012",
+  "taskName": "SEO Optimization",
+  "description": "Optimize website for search engines",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-02-15T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1734579200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:22:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:22:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-024-x4y5z6a7-b8c9-0123-xyza-bc4567890123",
+  "taskName": "Push Notifications",
+  "description": "Implement push notifications for mobile app",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-02-20T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1737411200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:23:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:23:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-025-y5z6a7b8-c9d0-1234-yzab-cd5678901234",
+  "taskName": "Report Generation",
+  "description": "Create automated report generation system",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-03-10T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1739923200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:24:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:24:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-026-z6a7b8c9-d0e1-2345-zabc-de6789012345",
+  "taskName": "Product Reviews System",
+  "description": "Implement product rating and review system",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-03-15T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1742515200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:25:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:25:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-027-a7b8c9d0-e1f2-3456-abcd-ef7890123456",
+  "taskName": "Real-time Analytics",
+  "description": "Implement real-time data analytics dashboard",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-04-20T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1745193600000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:26:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:26:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-028-b8c9d0e1-f2g3-4567-bcde-fg8901234567",
+  "taskName": "Payroll System",
+  "description": "Develop automated payroll processing",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-05-25T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1747872000000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:27:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:27:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-029-c9d0e1f2-g3h4-5678-cdef-gh9012345678",
+  "taskName": "Database Backup System",
+  "description": "Implement automated database backups",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-06-30T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1750464000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:28:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:28:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-030-d0e1f2g3-h4i5-6789-defg-hi0123456789",
+  "taskName": "Logging System",
+  "description": "Implement comprehensive application logging",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-07-05T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1753142400000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:29:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:29:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-031-e1f2g3h4-i5j6-7890-efgh-ij1234567890",
+  "taskName": "Social Media Integration",
+  "description": "Add social media sharing features",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-08-10T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1755734400000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T06:02:13.117Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-032-f2g3h4i5-j6k7-8901-fghi-jk2345678901",
+  "taskName": "Inventory Forecasting",
+  "description": "Implement AI-based inventory forecasting",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-09-15T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1758412800000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:31:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:31:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-033-g3h4i5j6-k7l8-9012-ghij-kl3456789012",
+  "taskName": "Content Management System",
+  "description": "Build CMS for website content updates",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-02-28T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1734579200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:32:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:32:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-034-h4i5j6k7-l8m9-0123-hijk-lm4567890123",
+  "taskName": "Offline Mode",
+  "description": "Implement offline functionality for mobile app",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-03-05T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1737411200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:33:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:33:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-035-i5j6k7l8-m9n0-1234-ijkl-mn5678901234",
+  "taskName": "Customer Support Module",
+  "description": "Build customer support ticket system",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-03-20T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1739923200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:34:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:34:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-036-j6k7l8m9-n0o1-2345-jklm-no6789012345",
+  "taskName": "Wishlist Feature",
+  "description": "Add wishlist functionality to e-commerce",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-03-25T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1742515200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:35:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:35:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-037-k7l8m9n0-o1p2-3456-klmn-op7890123456",
+  "taskName": "Predictive Analytics",
+  "description": "Implement ML models for predictions",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-04-30T18:30:00.000Z"
+  },
+  "status": "UNDER_REVIEW",
+  "projectId": "PR-1745193600000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:36:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:36:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-038-l8m9n0o1-p2q3-4567-lmno-pq8901234567",
+  "taskName": "Recruitment Portal",
+  "description": "Build online job application portal",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-05-30T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1747872000000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:37:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:37:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-039-m9n0o1p2-q3r4-5678-mnop-qr9012345678",
+  "taskName": "Disaster Recovery Plan",
+  "description": "Implement disaster recovery procedures",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-07-10T18:30:00.000Z"
+  },
+  "status": "NEW",
+  "projectId": "PR-1750464000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:38:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:38:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-040-n0o1p2q3-r4s5-6789-nopq-rs0123456789",
+  "taskName": "Audit Trail System",
+  "description": "Implement comprehensive audit logging",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-08-15T18:30:00.000Z"
+  },
+  "status": "IN_PROGRESS",
+  "projectId": "PR-1753142400000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2026-01-18T14:39:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T14:39:00.000Z"
+  },
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-1a2b3c4d-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "UI/UX Design Finalization",
+  "description": "Complete final UI/UX design mockups for intranet portal",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2025-09-20T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1728144000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-08-15T10:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:53:33.420Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-2b3c4d5e-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "Backend API Development",
+  "description": "Develop REST APIs for document sharing module",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2025-09-25T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1728144000000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-08-20T09:15:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:54:02.251Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-3c4d5e6f-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "User Acceptance Testing",
+  "description": "Conduct UAT with department heads and gather feedback",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2025-10-03T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1728144000000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-09-28T14:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:55:21.714Z"
+  },
+  "paymentStatus": "PAID",
+  "paymentAmount": 14000,
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-4d5e6f7a-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "Data Migration Planning",
+  "description": "Create detailed plan for migrating accounting data",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2025-10-20T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1730419200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-09-25T11:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:54:26.307Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-5e6f7a8b-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "ERP System Configuration",
+  "description": "Configure new ERP system according to business requirements",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2025-10-28T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1730419200000",
+  "assignedToUserId": "EMP001",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-10-05T09:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:55:27.068Z"
+  },
+  "paymentStatus": "PAID",
+  "paymentAmount": 12666,
+  "_class": "com.workplanner.data.task.entity.Task"
+},
+{
+  "_id": "TASK-6f7a8b9c-e249-4f2e-9d90-d522ba98a3e9",
+  "taskName": "Training and Documentation",
+  "description": "Train accounting staff and create user documentation",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2025-10-31T18:30:00.000Z"
+  },
+  "status": "COMPLETED",
+  "projectId": "PR-1730419200000",
+  "assignedToUserId": "EMP002",
+  "createdBy": "MANAGER_001",
+  "createdAt": {
+    "$date": "2025-10-15T14:20:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-25T05:54:41.344Z"
+  },
+  "paymentStatus": "PENDING",
+  "_class": "com.workplanner.data.task.entity.Task"
+}]

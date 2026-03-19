@@ -1,0 +1,156 @@
+[{
+  "_id": "PR-1734579200000",
+  "projectName": "Website Redesign",
+  "description": "Complete overhaul of company website with modern design",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-01-18T18:30:00.000Z"
+  },
+  "cost": 50000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1737411200000",
+  "projectName": "Mobile App Development",
+  "description": "Build cross-platform mobile application for iOS and Android",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-02-15T18:30:00.000Z"
+  },
+  "cost": 75000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1739923200000",
+  "projectName": "CRM System Upgrade",
+  "description": "Upgrade existing CRM to latest version with new features",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-03-20T18:30:00.000Z"
+  },
+  "cost": 35000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1742515200000",
+  "projectName": "E-commerce Platform",
+  "description": "Develop new online store with payment integration",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-04-25T18:30:00.000Z"
+  },
+  "cost": 90000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1745193600000",
+  "projectName": "Data Analytics Dashboard",
+  "description": "Create interactive dashboard for business analytics",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-05-30T18:30:00.000Z"
+  },
+  "cost": 45000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1747872000000",
+  "projectName": "Internal HR System",
+  "description": "Build human resources management system",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-07-05T18:30:00.000Z"
+  },
+  "cost": 25000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1750464000000",
+  "projectName": "Cloud Migration",
+  "description": "Migrate on-premise servers to AWS cloud infrastructure",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2026-08-10T18:30:00.000Z"
+  },
+  "cost": 65000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1753142400000",
+  "projectName": "API Gateway Development",
+  "description": "Design and implement API gateway for microservices",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-09-15T18:30:00.000Z"
+  },
+  "cost": 40000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1755734400000",
+  "projectName": "Marketing Automation",
+  "description": "Implement automated marketing campaign system",
+  "priority": "LOW",
+  "deadline": {
+    "$date": "2026-10-20T18:30:00.000Z"
+  },
+  "cost": 30000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1758412800000",
+  "projectName": "Inventory Management System",
+  "description": "Develop system for tracking and managing inventory",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2026-11-25T18:30:00.000Z"
+  },
+  "cost": 55000,
+  "createdBy": "MANAGER_001",
+  "status": "IN_PROGRESS",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1728144000000",
+  "projectName": "Company Intranet Portal",
+  "description": "Development of internal portal for company communications and document sharing",
+  "priority": "HIGH",
+  "deadline": {
+    "$date": "2025-10-05T18:30:00.000Z"
+  },
+  "cost": 42000,
+  "createdBy": "MANAGER_001",
+  "status": "COMPLETED",
+  "_class": "com.workplanner.data.project.model.Project"
+},
+{
+  "_id": "PR-1730419200000",
+  "projectName": "Legacy System Migration",
+  "description": "Migrate from legacy accounting system to modern ERP solution",
+  "priority": "MEDIUM",
+  "deadline": {
+    "$date": "2025-11-01T18:30:00.000Z"
+  },
+  "cost": 38000,
+  "createdBy": "MANAGER_001",
+  "status": "COMPLETED",
+  "_class": "com.workplanner.data.project.model.Project"
+}]

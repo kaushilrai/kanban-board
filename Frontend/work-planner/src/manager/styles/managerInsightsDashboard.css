@@ -1,0 +1,286 @@
+/* =========================
+   PAGE WRAPPER
+   ========================= */
+
+.manager-insights-page {
+  padding: 24px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* =========================
+   PAGE HEADER
+   ========================= */
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.page-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =========================
+   TOGGLE BUTTONS
+   ========================= */
+
+.insights-toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.insights-toggle button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.insights-toggle button:hover {
+  background-color: #f3f4f6;
+}
+
+.insights-toggle button.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* =========================
+   SECTION
+   ========================= */
+
+.insights-section {
+  margin-bottom: 32px;
+}
+
+.insights-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+/* =========================
+   GRID
+   ========================= */
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   CARDS
+   ========================= */
+
+.insight-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+.insight-card h6 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 14px;
+}
+
+/* =========================
+   BAR CHART POLISH (RECHARTS)
+   ========================= */
+
+/* Remove sharp edges & grid noise */
+.recharts-bar-rectangle path {
+  rx: 6;
+  ry: 6;
+}
+
+/* Softer bar colors */
+.recharts-bar-rectangle {
+  fill: #2563eb;
+}
+
+/* Axis styling */
+.recharts-cartesian-axis-tick text {
+  fill: #6b7280;
+  font-size: 12px;
+}
+
+.recharts-cartesian-axis-line,
+.recharts-cartesian-axis-tick-line {
+  stroke: #e5e7eb;
+}
+
+/* Grid lines subtle */
+.recharts-cartesian-grid line {
+  stroke: #f1f5f9;
+}
+
+/* Tooltip polish */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.recharts-default-tooltip {
+  background-color: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-size: 13px;
+  color: #111827;
+}
+
+/* =========================
+   PIE CHART POLISH
+   ========================= */
+
+.recharts-pie-label-text {
+  fill: #374151;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* =========================
+   AI INSIGHT BOX
+   ========================= */
+
+.ai-insight-box {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.ai-insight-box strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 6px;
+}
+
+.ai-insight-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.ai-insight-box li {
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+/* =========================
+   SELECT DROPDOWN
+   ========================= */
+
+.form-select {
+  max-width: 320px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* =========================
+   UTILITIES
+   ========================= */
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+.p-4 {
+  padding: 16px;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.kpi-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.kpi-label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.kpi-card.success {
+  border-left: 4px solid #22c55e;
+}
+
+.kpi-card.warning {
+  border-left: 4px solid #f59e0b;
+}
+
+.kpi-card.danger {
+  border-left: 4px solid #ef4444;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .insights-toggle {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-select {
+    max-width: 100%;
+  }
+}

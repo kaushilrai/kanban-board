@@ -1,0 +1,131 @@
+/* =========================
+   AUTH PAGE - FORCE DARK SAAS
+   ========================= */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   MAIN LAYOUT
+   ========================= */
+
+.auth-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+
+  /* 🔑 THIS MOVES CONTENT LEFT */
+  justify-content: flex-start;
+
+  padding: 60px 100px;
+  gap: 80px;
+
+  background: linear-gradient(135deg, #0b1c26, #12232e, #1b3a4b);
+}
+
+/* =========================
+   LEFT SIDE - TEXT
+   ========================= */
+
+.auth-text {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.auth-text-content {
+  max-width: 420px;
+}
+
+.app-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.app-tagline {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #9fd3ff;
+}
+
+.app-description {
+  margin-top: 24px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #c7d9e5;
+}
+
+/* =========================
+   CENTER - IMAGE (LEFT-SHIFTED)
+   ========================= */
+
+.auth-image {
+  flex: 2;
+  display: flex;
+  max-width: 720px;   
+  align-items: center;
+  justify-content: flex-start; /* ⬅ important */
+  margin-left: -170px;
+}
+
+.auth-hero-content {
+  width: auto;
+  display: flex;
+  justify-content: flex-start; /* ⬅ important */
+  transform: translateY(-20px);
+}
+
+.auth-hero-image {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.65;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.4));
+}
+
+/* =========================
+   RIGHT SIDE - LOGIN CARD
+   ========================= */
+
+.auth-form-wrapper {
+  width: 420px;
+  flex-shrink: 0;
+
+  /* 🔑 PUSH LOGIN CARD TO RIGHT */
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 1024px) {
+  .auth-content {
+    flex-direction: column;
+    padding: 40px 24px;
+  }
+
+  .auth-text,
+  .auth-image {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .auth-hero-content {
+    justify-content: center;
+  }
+
+  .auth-form-wrapper {
+    width: 100%;
+    margin-left: 0;
+  }
+}

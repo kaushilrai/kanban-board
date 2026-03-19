@@ -1,0 +1,284 @@
+/* Compact, standardized header styles
+   - Keeps layout responsive
+   - Uses consistent spacing, radii and hover behavior
+*/
+
+/* Root variables (small set used by header) */
+:root {
+  --header-bg-start: #0f172a;
+  --header-bg-end: #1e293b;
+  --header-radius: 16px;
+  --header-gap: 20px;
+  --header-color: #ffffff;
+  --header-shadow: 0 8px 25px rgba(15, 23, 42, 0.3);
+  --muted: rgba(255, 255, 255, 0.85);
+  --accent-dark: #1e293b;
+  --control-size: 44px;
+  --control-padding-x: 12px;
+  --control-radius: 8px;
+}
+
+/* Global header container */
+.global-header {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+
+  z-index: 1000;
+
+  margin: 0;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, var(--header-bg-start) 0%, var(--header-bg-end) 100%);
+  color: var(--header-color);
+  border-radius: var(--header-radius);
+  box-shadow: var(--header-shadow);
+  min-height: 70px;
+  gap: var(--header-gap);
+}
+
+/* Brand / logo region */
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 250px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.header-brand:hover { opacity: 0.9; }
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #94a3b8;
+  backdrop-filter: blur(6px);
+  border: 2px solid rgba(255,255,255,0.12);
+}
+
+.brand-title { display:flex; flex-direction:column; }
+.title-main { font-weight: 800; font-size: 20px; line-height:1; }
+.title-sub  { font-size: 13px; margin-top:4px; color: var(--muted); }
+
+/* Logged-in user area */
+.header-user { 
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.role-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.logged-in-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Profile info block */
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 var(--control-padding-x);
+  height: var(--control-size);
+  background: rgba(255,255,255,0.06);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.06);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.profile-info:hover {
+  background: rgba(255,255,255,0.09);
+}
+
+.user-avatar {
+  width: calc(var(--control-size) - 8px);
+  height: calc(var(--control-size) - 8px);
+  border-radius: 50%;
+  display: block;
+  object-fit: cover;
+  background: linear-gradient(135deg,#94a3b8 0%, #64748b 100%);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.18);
+}
+
+.user-details { flex:1; display:flex; flex-direction:column; }
+.user-name { font-weight:700; font-size:15px; }
+.user-role { font-size:12px; color: rgba(255,255,255,0.9); margin-top:2px; }
+
+/* PROFILE DROPDOWN */
+.profile-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profile-dropdown:hover .profile-dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.profile-dropdown-content {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: all 0.18s ease;
+  z-index: 100;
+}
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  width: 100%;
+  background: none;
+  border: none;
+  color: #e2e8f0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  text-align: left;
+  transition: all 0.12s ease;
+}
+.dropdown-item:hover { background: rgba(255, 255, 255, 0.06); color:#ffffff; }
+
+.dropdown-item.logout {
+  color: #f87171;
+}
+
+.dropdown-item.logout:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* Action buttons next to profile (icons only) */
+.user-actions { display:flex; align-items: center; gap: 12px; }
+.user-actions, .logged-in-controls { margin-left: auto; }
+.user-action-btn {
+  padding: 0 var(--control-padding-x);
+  height: var(--control-size);
+  border-radius: var(--control-radius);
+  font-weight: 600;
+  font-size: 13px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.03);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  position: relative;
+  transition: all 0.12s ease;
+}
+.user-action-btn i { font-size: 16px; }
+.user-action-btn:hover { transform: translateY(-2px); }
+
+/* Register button variant */
+.user-action-btn.register {
+  background: rgba(76,217,165,0.14);
+  border-color: rgba(76,217,165,0.35);
+  color: #9ff3cf;
+}
+
+/* Login button variant */
+.user-action-btn.login {
+  background: rgba(79,195,247,0.14);
+  border-color: rgba(79,195,247,0.35);
+  color: #9adcfb;
+}
+
+/* visible label next to icon — small, non-intrusive */
+.user-action-btn .action-label {
+  margin: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* ===============================
+   ANIMATION
+   =============================== */
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1100px) {
+  .global-header { 
+    flex-direction: column; 
+    gap: 16px; 
+    padding: 16px; 
+    text-align: center; 
+  }
+  .header-brand { 
+    justify-content: center; 
+    min-width: auto; 
+  }
+  .logged-in-controls {
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-logo { width:40px; height:40px; font-size:18px; }
+  .title-main { font-size:18px; }
+  .title-sub { font-size:12px; }
+  
+  .notification-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+  
+  .user-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .profile-dropdown-content {
+    min-width: 180px;
+  }
+}
+

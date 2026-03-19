@@ -1,0 +1,28 @@
+package com.workplanner.auth_service.dto;
+
+public class ApprovedEmployeeResponse {
+
+    private String userId;
+    private String name;
+    private String email;
+
+    public ApprovedEmployeeResponse() {}
+
+    public ApprovedEmployeeResponse(String userId, String name, String email) {
+        this.userId = userId;
+        this.name = name;
+        this.email = email;
+    }
+
+    public String getUserId() {
+        return userId;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+}

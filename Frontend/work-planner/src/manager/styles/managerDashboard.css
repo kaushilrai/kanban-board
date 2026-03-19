@@ -1,0 +1,406 @@
+/* =========================
+   BOOTSTRAP ISOLATION (IMPORTANT)
+   ========================= */
+
+.manager-project-card,
+.manager-project-card * {
+  box-sizing: border-box;
+}
+
+.manager-project-card .card,
+.manager-project-card .card-body,
+.manager-project-card .card-footer {
+  all: unset;
+  display: block;
+}
+
+.manager-project-card button,
+.manager-project-card input,
+.manager-project-card select {
+  font-family: inherit;
+}
+
+/* =========================
+   MANAGER DASHBOARD (CANVAS)
+   ========================= */
+
+.manager-dashboard {
+  padding: 24px;
+  background-color: #f4f6f9;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: calc(100vh - 140px);
+}
+
+/* =========================
+   PAGE HEADER (IDENTITY)
+   ========================= */
+
+.page-header {
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  border-radius: 16px;
+  padding: 20px 24px;
+}
+
+.page-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #111827;
+}
+
+.page-header p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* =========================
+   CONTROLS ROW
+   ========================= */
+
+.manager-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.filter-input {
+  flex: 1;
+  min-width: 280px;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.filter-select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+/* =========================
+   PRIMARY CTA
+   ========================= */
+
+.manager-controls .btn-primary {
+  margin-left: auto;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   STATES
+   ========================= */
+
+.state-box {
+  margin: auto;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.state-box.error {
+  color: #dc2626;
+}
+
+.empty-state {
+  margin: auto;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =========================
+   PROJECT LIST CANVAS
+   ========================= */
+
+.project-grid-wrapper {
+  width: 100%;
+  background-color: #f8fafc;
+  padding: 16px;
+  border-radius: 20px;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* =========================
+   MANAGER PROJECT CARD
+   ========================= */
+
+.manager-project-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgba(16, 24, 40, 0.05),
+    0 8px 20px rgba(16, 24, 40, 0.06);
+}
+
+/* =========================
+   PROJECT HEADER
+   ========================= */
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 20px 12px 20px;
+  background-color: #fafbfc;
+  border-bottom: 1px solid #e5e7eb;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.project-meta {
+  font-size: 12.5px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* =========================
+   PRIORITY BADGES
+   ========================= */
+
+.priority-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.priority-low {
+  background-color: #eef2ff;
+  color: #3730a3;
+}
+
+.priority-medium {
+  background-color: #fff7ed;
+  color: #9a3412;
+}
+
+.priority-high {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* =========================
+   PROJECT ERROR
+   ========================= */
+
+.project-error {
+  margin: 10px 20px 0 20px;
+  padding: 8px 12px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+.project-success {
+  margin: 10px 20px 0 20px;
+  padding: 8px 12px;
+  background-color: #dcfce7;   /* soft green */
+  color: #166534;              /* success green */
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+/* =========================
+   TASK GRID (NESTED SURFACE)
+   ========================= */
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  padding: 14px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  margin: 14px 20px 0 20px;
+  background-color: #f1f5f9;
+}
+
+
+
+
+/* =========================
+   TASK TILE
+   ========================= */
+
+.task-tile {
+  position: relative;
+  min-height: 145px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  align-items: stretch;
+}
+
+.task-status-strip {
+  width: 4px;
+  flex-shrink: 0;
+}
+
+/* =========================
+   TASK CONTENT
+   ========================= */
+
+.task-content {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.task-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-meta {
+  font-size: 12px;
+  color: #374151;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.task-desc {
+  font-size: 12px;
+  color: #6b7280;
+  white-space: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-height: calc(1.4em * 1);
+}
+
+.task-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-priority {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.task-remaining {
+  font-size: 11.5px;
+  color: #374151;
+}
+
+/* =========================
+   TASK STATUS BADGE
+   ========================= */
+
+.task-status-badge {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid;
+  background-color: #ffffff;
+  z-index: 2;
+}
+
+/* =========================
+   PROJECT FOOTER
+   ========================= */
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-top: 1px solid #e5e7eb;
+  background-color: #fafafa;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.btn-outline {
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  background-color: #ffffff;
+  color: #2563eb;
+}
+
+/* ===== SOFT SENIOR COLOR POLISH (ADD-ON) ===== */
+
+.manager-dashboard {
+  background-color: #f2f4f8; /* very subtle */
+}
+
+.project-grid-wrapper {
+  background-color: #f7f9fc;
+}
+
+.project-header {
+  background-color: #f1f5f9;
+}
+
+

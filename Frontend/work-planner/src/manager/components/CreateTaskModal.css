@@ -1,0 +1,134 @@
+.modal-card.task-modal {
+  width: 720px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.project-context {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.form-row.three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 16px;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.status-label {
+  font-size: 14px;
+  color: #374151;
+}
+
+.status-badge {
+  background: #e5e7eb;
+  color: #111827;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+/* =========================
+   EXISTING TASKS (HEADER)
+   ========================= */
+
+.existing-tasks-wrapper {
+  position: relative;
+  margin-right: 12px;
+}
+
+/* REPLACED LINK → DROPDOWN CONTROL */
+.existing-tasks-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #111827;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.15s ease;
+}
+
+.existing-tasks-trigger:hover {
+  background-color: #f3f4f6;
+  border-color: #c7cad1;
+}
+
+.existing-tasks-trigger .chevron {
+  font-size: 10px;
+  color: #6b7280;
+}
+
+/* =========================
+   EXISTING TASKS POPOVER
+   ========================= */
+
+.existing-tasks-dropdown {
+  position: absolute;
+  top: 26px;
+  right: 0;
+  width: 240px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+  z-index: 100;
+}
+
+/* Empty state */
+.existing-task-empty {
+  font-size: 12px;
+  color: #6b7280;
+  padding: 8px;
+  text-align: center;
+}
+
+/* =========================
+   TASK ITEM (MATCH CARD UI)
+   ========================= */
+
+.existing-task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.existing-task-item:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.existing-task-item:hover {
+  background-color: #f9fafb;
+}
+
+.existing-task-name {
+  color: #111827;
+  font-weight: 500;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
